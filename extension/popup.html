@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pregnancy & Ovulation Calculator</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <h1>Pregnancy &amp; Ovulation Calculator</h1>
+  <p class="by">by Wellspring IVF &amp; Women's Hospital, Ahmedabad</p>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button class="tab active" data-tab="due" role="tab">Due date</button>
+  <button class="tab" data-tab="ovu" role="tab">Ovulation</button>
+  <button class="tab" data-tab="ivf" role="tab">IVF transfer</button>
+</nav>
+
+<section id="due" class="panel active">
+  <label>First day of last period
+    <input type="date" id="due-lmp">
+  </label>
+  <label>Usual cycle length (days)
+    <input type="number" id="due-cycle" min="20" max="45" value="28">
+  </label>
+  <button class="go" id="due-go">Calculate</button>
+  <div class="result" id="due-out" aria-live="polite"></div>
+</section>
+
+<section id="ovu" class="panel">
+  <label>First day of last period
+    <input type="date" id="ovu-lmp">
+  </label>
+  <label>Usual cycle length (days)
+    <input type="number" id="ovu-cycle" min="20" max="45" value="28">
+  </label>
+  <button class="go" id="ovu-go">Show next 3 cycles</button>
+  <div class="result" id="ovu-out" aria-live="polite"></div>
+</section>
+
+<section id="ivf" class="panel">
+  <label>Embryo transfer date
+    <input type="date" id="ivf-date">
+  </label>
+  <label>Embryo age at transfer
+    <select id="ivf-day">
+      <option value="3">Day 3 embryo</option>
+      <option value="5" selected>Day 5 blastocyst</option>
+      <option value="6">Day 6 blastocyst</option>
+    </select>
+  </label>
+  <button class="go" id="ivf-go">Calculate</button>
+  <div class="result" id="ivf-out" aria-live="polite"></div>
+</section>
+
+<p class="note">These dates are estimates. Cycles vary, and only your doctor's scan can confirm dates. Nothing you type leaves this browser.</p>
+
+<footer>
+  <a href="https://wellspringivfsurrogacy.com/" target="_blank" rel="noopener">wellspringivfsurrogacy.com</a>
+  <span>Satellite, Ahmedabad &middot; +91 90999 46050</span>
+</footer>
+<script src="popup.js"></script>
+</body>
+</html>
