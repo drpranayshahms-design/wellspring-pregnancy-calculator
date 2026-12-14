@@ -12,7 +12,7 @@ All results are estimates. Cycles differ from woman to woman, and only an ultras
 
 ## Install
 
-- From the Chrome Web Store: *link added after the listing is approved*
+- From the Chrome Web Store: [Pregnancy Due Date & Ovulation Calculator](https://chromewebstore.google.com/detail/pregnancy-due-date-ovulat/nikhfeckafaeclhdekhkhokficcgdhhl)
 - From source: download this repository, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and pick the `extension` folder.
 
 ## How the dates are worked out
