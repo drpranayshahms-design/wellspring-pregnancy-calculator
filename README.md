@@ -21,8 +21,9 @@ All results are estimates. Cycles differ from woman to woman, and only an ultras
 |---|---|
 | Due date from last period | last period + 280 days + (cycle length − 28) days |
 | Ovulation | next expected period − 14 days |
-| Fertile window | 5 days before ovulation to 1 day after |
+| Fertile window | 5 days before ovulation to ovulation day |
 | Due date after embryo transfer | transfer date + 263 days (day 3), + 261 (day 5), + 260 (day 6) |
+| Blood pregnancy test (beta hCG) | transfer date + 13 days |
 
 ## Who made this
 
