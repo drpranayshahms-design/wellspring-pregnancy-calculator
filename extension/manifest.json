@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Pregnancy Due Date & Ovulation Calculator - Wellspring IVF",
   "short_name": "Due Date Calculator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Free pregnancy due date, ovulation, fertile window and IVF transfer due date calculator. Works offline. No data collected.",
   "homepage_url": "https://wellspringivfsurrogacy.com/",
   "action": {

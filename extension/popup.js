@@ -60,7 +60,7 @@ document.getElementById('ovu-go').addEventListener('click', () => {
     const next = start + c * DAY;
     const ov = next - 14 * DAY;
     html += `<div class="card">Cycle starting ${fmt(start)}<br>` +
-      `Fertile window: <b>${fmt(ov - 5 * DAY)}</b> to <b>${fmt(ov + DAY)}</b><br>` +
+      `Fertile window: <b>${fmt(ov - 5 * DAY)}</b> to <b>${fmt(ov)}</b> (ovulation day)<br>` +
       `Likely ovulation: <b>${fmt(ov)}</b><br><small>Next period expected ${fmt(next)}</small></div>`;
   }
   show('ovu-out', html);
@@ -73,7 +73,7 @@ document.getElementById('ivf-go').addEventListener('click', () => {
   if (!t) return show('ivf-out', '<p class="err">Please enter the transfer date.</p>');
   const lmpEq = t - (14 + age) * DAY;      // LMP-equivalent date
   const due = lmpEq + 280 * DAY;
-  const test = t + (age >= 5 ? 9 : 11) * DAY; // typical beta hCG test day
+  const test = t + 13 * DAY; // beta hCG test: 13 days after transfer
   show('ivf-out',
     `<div class="card">Estimated due date: <b>${fmt(due)}</b></div>` +
     `<div class="card">Blood pregnancy test (beta hCG) usually around <b>${fmt(test)}</b><br><small>Follow the exact date your clinic gives you.</small></div>` +
